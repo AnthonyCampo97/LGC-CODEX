@@ -20,13 +20,15 @@ LGC-VIRTUAL/
 ├── carnes.html                 ← Módulo Carnes
 ├── sistemas.html                ← Módulo Sistemas (acceso restringido por password) 🆕
 ├── sagrilaft.html               ← Módulo COMPLIANCE/SAGRILAFT (especial)
+├── tips.html                    ← Módulo TIPS (información para personal interesado)
 │
 ├── img/
 │   ├── logo-la-gran-colombia.png   ← Logo principal (header + favicon)
 │   └── banner-landing.jpg          ← Imagen de fondo del landing
 │
 ├── docs/
-│   └── *.pdf                       ← Manuales PDF protegidos
+│   ├── *.pdf                       ← Manuales PDF protegidos
+│   └── tips/                       ← PDFs informativos del módulo TIPS
 │
 ├── style/
 │   └── style.css                   ← CSS único compartido por todas las páginas
@@ -53,6 +55,7 @@ LGC-VIRTUAL/
     ├── videos-carnes.js
     ├── videos-sistemas.js      ← (reemplaza a videos-otros.js) 🆕
     ├── videos-sagrilaft.js
+    ├── videos-tips.js          ← Datos de videos del módulo TIPS
     │
     ├── ── DATOS DE MANUALES PDF (uno por módulo) ──────
     ├── docs-financiero.js
@@ -62,6 +65,7 @@ LGC-VIRTUAL/
     ├── docs-carnes.js
     ├── docs-sistemas.js        ← (reemplaza a docs-otros.js) 🆕
     ├── docs-sagrilaft.js
+    ├── docs-tips.js            ← Datos de PDFs del módulo TIPS
     │
     ├── ── DATOS DE ENCUESTAS (solo COMPLIANCE) ────────
     ├── encuestas-sagrilaft.js
@@ -124,7 +128,7 @@ LGC-VIRTUAL/
 
 ---
 
-### Módulos estándar (Financiero, Comercial, Nómina, POS, Carnes, Sistemas)
+### Módulos estándar (Financiero, Comercial, Nómina, POS, Carnes, Sistemas, TIPS)
 
 Estructura idéntica en todos:
 ```
@@ -327,6 +331,17 @@ El visor de PDF usa **PDF.js renderizado en canvas**, lo que significa:
 
 ---
 
+## 💡 BOTÓN FLOTANTE TIPS
+
+- **Ubicación:** fijo en la esquina inferior izquierda, al lado opuesto al botón de WhatsApp.
+- **Etiqueta:** `TIPS`, con un icono de bombillo.
+- **Destino:** `tips.html`.
+- **Responsive:** en pantallas menores a 480px conserva solo el icono circular.
+- **Contenido:** videos y PDFs administrados desde `js/videos-tips.js` y `js/docs-tips.js`.
+- **PDFs:** deben ubicarse dentro de `docs/tips/`.
+
+---
+
 ## 🔧 FLUJO DE TRABAJO GIT
 
 ```bash
@@ -381,5 +396,6 @@ git push
 | HTTPS activo | ✅ OK |
 | **Módulo Otros** | 🗑️ Eliminado (reemplazado) |
 | **Módulo Sistemas con gate de password** 🆕 | ✅ OK — probado y en producción |
+| **Módulo TIPS con acceso desde botón flotante** | ✅ OK — listo para cargar contenido |
 | Videos de Sistemas subidos como "No listados" en YouTube | ⏳ Pendiente de confirmar |
 | Sitemap actualizado (otros.html → sistemas.html) | ⏳ Pendiente de revisar |
