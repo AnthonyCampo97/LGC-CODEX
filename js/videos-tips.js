@@ -10,8 +10,14 @@ const VIDEOS_SECCION = [
   // Ejemplo:
 {
    id: "tips1",
-   title: "Título del TIP",
-   description: "Información breve.",
+   title: "Phishing",
+   description: "riesgos y medidas de prevención",
    youtubeId: "AMzYkiDBCvk"
+   },
+   {
+   id: "tips2",
+   title: "Contraseña & MFA",
+   description: "Contraseñas seguras y autenticación multifactor",
+   youtubeId: "p8vHTwVqvWs"
 }
 ];

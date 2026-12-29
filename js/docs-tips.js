@@ -10,8 +10,14 @@ const DOCUMENTOS_SECCION = [
   // Para agregar un manual, copia este bloque:
   {
      id: "doc-tips1",
-     title: "Nombre del manual",
-     description: "Descripción breve.",
+     title: "Phishing",
+     description: "riesgos y medidas de prevención",
      file: "docs/tips/prevencion_phishing.pdf"
-  }
+   },
+   {
+     id: "doc-tips2",
+     title: "Contraseña & MFA",
+     description: "Contraseñas seguras y autenticación multifactor",
+     file: "docs/tips/Contrasenas_MFA.pdf"
+   }
 ];
