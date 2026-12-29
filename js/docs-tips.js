@@ -19,5 +19,11 @@ const DOCUMENTOS_SECCION = [
      title: "Contraseña & MFA",
      description: "Contraseñas seguras y autenticación multifactor",
      file: "docs/tips/Contrasenas_MFA.pdf"
+   },
+   {
+     id: "doc-tips3",
+     title: "Ingenieria social",
+     description: "suplantación de identidad",
+     file: "docs/tips/Ingenieriasocial_suplantacion.pdf"
    }
 ];

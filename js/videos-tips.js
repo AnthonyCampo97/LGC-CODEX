@@ -19,5 +19,11 @@ const VIDEOS_SECCION = [
    title: "Contraseña & MFA",
    description: "Contraseñas seguras y autenticación multifactor",
    youtubeId: "p8vHTwVqvWs"
-}
+   },
+   {
+   id: "tips3",
+   title: "Ingenieria social",
+   description: "suplantación de identidad",
+   youtubeId: "45EO2gvoKHI"
+   }
 ];
