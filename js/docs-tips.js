@@ -37,5 +37,11 @@ const DOCUMENTOS_SECCION = [
      title: "Protección de datos personales",
      description: "Tratar la información de clientes, empleados y proveedores  ",
      file: "docs/tips/ProteccionDatospersonales.pdf"
+   },
+   {
+     id: "doc-tips6",
+     title: "Ransomware y archivos maliciosos",
+     description: "Evitar la ejecución de archivos maliciosos y actuar correctamente",
+     file: "docs/tips/RansomwareArchivosMaliciosos.pdf"
    }
 ];

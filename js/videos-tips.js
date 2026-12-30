@@ -37,5 +37,11 @@ const VIDEOS_SECCION = [
    title: "Protección de datos personales",
    description: "Tratar la información de clientes, empleados y proveedores  ",
    youtubeId: "V4NPC4OvBqg"
+   },
+   {
+   id: "tips6",
+   title: "Ransomware y archivos maliciosos",
+   description: "Evitar la ejecución de archivos maliciosos y actuar correctamente",
+   youtubeId: "xpFU4n2iHN8"
    }
 ];
