@@ -25,5 +25,17 @@ const DOCUMENTOS_SECCION = [
      title: "Ingenieria social",
      description: "suplantación de identidad",
      file: "docs/tips/Ingenieriasocial_suplantacion.pdf"
+   },
+   {
+     id: "doc-tips4",
+     title: "Fraude en pagos y facturación",
+     description: "controles de verificación ",
+     file: "docs/tips/Fraudepagos_facturacion.pdf"
+   },
+   {
+     id: "doc-tips5",
+     title: "Protección de datos personales",
+     description: "Tratar la información de clientes, empleados y proveedores  ",
+     file: "docs/tips/ProteccionDatospersonales.pdf"
    }
 ];

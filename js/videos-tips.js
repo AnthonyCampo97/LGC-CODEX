@@ -25,5 +25,17 @@ const VIDEOS_SECCION = [
    title: "Ingenieria social",
    description: "suplantación de identidad",
    youtubeId: "45EO2gvoKHI"
+   },
+   {
+   id: "tips4",
+   title: "Fraude en pagos y facturación",
+   description: "controles de verificación ",
+   youtubeId: "nPrK1fhw_Lg"
+   },
+   {
+   id: "tips5",
+   title: "Protección de datos personales",
+   description: "Tratar la información de clientes, empleados y proveedores  ",
+   youtubeId: "V4NPC4OvBqg"
    }
 ];
